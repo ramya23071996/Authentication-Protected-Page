@@ -1,0 +1,50 @@
+const styles = {
+  container: {
+    fontFamily: "'Segoe UI', Tahoma, Geneva, Verdana, sans-serif",
+    maxWidth: '600px',
+    margin: '40px auto',
+    padding: '20px',
+    border: '1px solid #ddd',
+    borderRadius: '8px',
+    boxShadow: '0 4px 12px rgba(0,0,0,0.1)',
+    textAlign: 'center',
+    backgroundColor: '#f9f9f9',
+  },
+  header: {
+    marginBottom: '24px',
+    fontSize: '1.8rem',
+    color: '#333',
+  },
+  buttons: {
+    marginBottom: '20px',
+  },
+  button: {
+    backgroundColor: '#007bff',
+    border: 'none',
+    color: '#fff',
+    padding: '10px 18px',
+    margin: '0 6px',
+    fontSize: '1rem',
+    borderRadius: '4px',
+    cursor: 'pointer',
+    transition: 'background-color 0.3s ease',
+  },
+  buttonHover: {
+    backgroundColor: '#0056b3',
+  },
+  accessDenied: {
+    color: '#e74c3c',
+    fontWeight: '600',
+    fontSize: '1.2rem',
+    marginTop: '40px',
+  },
+  protectedTitle: {
+    color: '#2c3e50',
+    fontSize: '1.5rem',
+    marginBottom: '8px',
+  },
+  protectedText: {
+    color: '#555',
+    fontSize: '1.1rem',
+  },
+};
